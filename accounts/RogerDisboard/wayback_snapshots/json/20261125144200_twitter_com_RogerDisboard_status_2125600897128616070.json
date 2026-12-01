@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125378943142264837",
+    "created_at": "2026-11-25T14:42:00.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:42:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125600897128616070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1634930304107581446",
+          "start": 0,
+          "username": "No102_Element"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125600897128616070",
+    "in_reply_to_user_id": "1634930304107581446",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125385087168721364",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@No102_Element 🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125378943142264837",
+        "created_at": "2026-11-25T14:42:00.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125600897128616070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1634930304107581446",
+              "start": 0,
+              "username": "No102_Element"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125600897128616070",
+        "in_reply_to_user_id": "1634930304107581446",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125385087168721364",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@No102_Element 🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634930304107581446",
+        "conversation_id": "2125378943142264837",
+        "created_at": "2026-11-25T00:24:27.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125385087168721364"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946593949180993536",
+              "start": 0,
+              "username": "RogerDisboard"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125385087168721364",
+        "in_reply_to_user_id": "1946593949180993536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125378943142264837",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RogerDisboard 搓搓搓搓搓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125600897128616070",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1169,
+          "like_count": 9865,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2706
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-12T14:52:26.000Z",
+        "description": "蓝色的田野会带来什么？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/no102_element",
+                "end": 23,
+                "expanded_url": "https://ngl.link/no102_element",
+                "start": 0,
+                "url": "https://t.co/Nmd4Acqe3o"
+              }
+            ]
+          }
+        },
+        "id": "1634930304107581446",
+        "is_identity_verified": false,
+        "location": "群山间的薄云下",
+        "most_recent_tweet_id": "2125468662198878358",
+        "name": "第102次望向远方",
+        "pinned_tweet_id": "2035521953663242718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634930304107581446/1759546231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028146915486175232/tJXLqv4W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110,
+          "following_count": 597,
+          "like_count": 9257,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 1950
+        },
+        "url": "https://t.co/Nmd4Acqe3o",
+        "username": "No102_Element",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

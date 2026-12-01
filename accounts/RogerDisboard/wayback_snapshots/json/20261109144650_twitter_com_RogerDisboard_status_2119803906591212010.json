@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2119803906591212010",
+    "created_at": "2026-11-09T14:46:50.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T15:46:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119803906591212010"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/RogerDisboard/…",
+          "end": 131,
+          "expanded_url": "https://twitter.com/RogerDisboard/status/2119449595583549585",
+          "start": 108,
+          "url": "https://t.co/WgmbqxrlVB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119803906591212010",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119449595583549585",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的班主任是一个很矛盾的人\n一方面在单独交流是他是一个和蔼可亲而且通情达理的人，也很在乎学生感受\n但反过来说，他的教学方法不太适应现在的环境，而且当他面对全班同学，尤其是谈到成绩时就会开启批斗模式，全无道理可言…… https://t.co/WgmbqxrlVB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2119803906591212010",
+        "created_at": "2026-11-09T14:46:50.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:46:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119803906591212010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RogerDisboard/…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/RogerDisboard/status/2119449595583549585",
+              "start": 108,
+              "url": "https://t.co/WgmbqxrlVB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119803906591212010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119449595583549585",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的班主任是一个很矛盾的人\n一方面在单独交流是他是一个和蔼可亲而且通情达理的人，也很在乎学生感受\n但反过来说，他的教学方法不太适应现在的环境，而且当他面对全班同学，尤其是谈到成绩时就会开启批斗模式，全无道理可言…… https://t.co/WgmbqxrlVB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2119449595583549585",
+        "created_at": "2026-11-08T15:18:55.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:18:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119449595583549585"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119449595583549585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 126,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“人活着就是为了那点面子”这种话是一个班主任对学生能说出来的吗😮‍💨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2119803906591212010",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 637,
+          "following_count": 1095,
+          "like_count": 9371,
+          "listed_count": 0,
+          "media_count": 290,
+          "tweet_count": 2561
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

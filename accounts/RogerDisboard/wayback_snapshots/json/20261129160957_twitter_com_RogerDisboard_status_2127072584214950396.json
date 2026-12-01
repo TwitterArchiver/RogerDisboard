@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2127048064074412359",
+    "created_at": "2026-11-29T16:09:57.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:09:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127072584214950396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1966191605615841280",
+          "start": 0,
+          "username": "LiuZe77892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127072584214950396",
+    "in_reply_to_user_id": "1966191605615841280",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127072445437735291",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LiuZe77892 没事我也菜（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2127048064074412359",
+        "created_at": "2026-11-29T16:09:57.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:09:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127072584214950396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1966191605615841280",
+              "start": 0,
+              "username": "LiuZe77892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127072584214950396",
+        "in_reply_to_user_id": "1966191605615841280",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127072445437735291",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiuZe77892 没事我也菜（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966191605615841280",
+        "conversation_id": "2127048064074412359",
+        "created_at": "2026-11-29T16:09:24.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:09:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127072445437735291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946593949180993536",
+              "start": 0,
+              "username": "RogerDisboard"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127072445437735291",
+        "in_reply_to_user_id": "1946593949180993536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127071832763510929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RogerDisboard 我塔2很菜的😭，也就塔1全角色a20。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2127072584214950396",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 677,
+          "following_count": 1195,
+          "like_count": 10076,
+          "listed_count": 0,
+          "media_count": 298,
+          "tweet_count": 2793
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T17:26:44.000Z",
+        "description": "一个英国苦逼生物本科生，现任食指传令员",
+        "id": "1966191605615841280",
+        "is_identity_verified": false,
+        "location": "Aberdeen, Scotland",
+        "most_recent_tweet_id": "2127072445437735291",
+        "name": "我们的未来在哪",
+        "pinned_tweet_id": "2124587962813816882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966191605615841280/1795779666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114745710662811648/bp64JS81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2725,
+          "following_count": 2777,
+          "like_count": 12432,
+          "listed_count": 1,
+          "media_count": 204,
+          "tweet_count": 8883
+        },
+        "url": "",
+        "username": "LiuZe77892",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

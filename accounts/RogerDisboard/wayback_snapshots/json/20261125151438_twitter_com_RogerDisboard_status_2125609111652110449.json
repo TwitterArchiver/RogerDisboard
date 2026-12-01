@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125609111652110449",
+    "created_at": "2026-11-25T15:14:38.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:14:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125609111652110449"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 29,
+          "tag": "KEPIGAME"
+        },
+        {
+          "end": 46,
+          "start": 39,
+          "tag": "我知道你几岁"
+        }
+      ],
+      "urls": [
+        {
+          "description": "用你记得的流行事物猜出年龄的免费小游戏。回答以前流行的游戏、节目、歌曲和流行语，问题会根据你的回答而变化，最后只说一次：“你今年__岁。”问到确定为止，免下载，手机和电脑都能玩。",
+          "display_url": "kepigame.com/share/zh-Hans/…",
+          "end": 70,
+          "expanded_url": "https://kepigame.com/share/zh-Hans/nenrei.html",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2124850575733039104/Hqw92ohe?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2124850575733039104/Hqw92ohe?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 47,
+          "status": 200,
+          "title": "我知道你几岁｜用流行记忆猜年龄的小游戏｜KEPIGAME",
+          "unwound_url": "https://kepigame.com/share/zh-Hans/nenrei.html",
+          "url": "https://t.co/GCuG4QvrB7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125609111652110449",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我知道你几岁\n“你今年18岁。”\n31题就被完全猜中了🎯\n#KEPIGAME #我知道你几岁 https://t.co/GCuG4QvrB7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125609111652110449",
+        "created_at": "2026-11-25T15:14:38.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:14:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125609111652110449"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "KEPIGAME"
+            },
+            {
+              "end": 46,
+              "start": 39,
+              "tag": "我知道你几岁"
+            }
+          ],
+          "urls": [
+            {
+              "description": "用你记得的流行事物猜出年龄的免费小游戏。回答以前流行的游戏、节目、歌曲和流行语，问题会根据你的回答而变化，最后只说一次：“你今年__岁。”问到确定为止，免下载，手机和电脑都能玩。",
+              "display_url": "kepigame.com/share/zh-Hans/…",
+              "end": 70,
+              "expanded_url": "https://kepigame.com/share/zh-Hans/nenrei.html",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124850575733039104/Hqw92ohe?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124850575733039104/Hqw92ohe?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 47,
+              "status": 200,
+              "title": "我知道你几岁｜用流行记忆猜年龄的小游戏｜KEPIGAME",
+              "unwound_url": "https://kepigame.com/share/zh-Hans/nenrei.html",
+              "url": "https://t.co/GCuG4QvrB7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125609111652110449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我知道你几岁\n“你今年18岁。”\n31题就被完全猜中了🎯\n#KEPIGAME #我知道你几岁 https://t.co/GCuG4QvrB7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125609111652110449",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1174,
+          "like_count": 9917,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2724
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

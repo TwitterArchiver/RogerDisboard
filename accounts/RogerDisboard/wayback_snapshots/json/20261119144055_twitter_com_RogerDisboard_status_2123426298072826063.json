@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2123348422547894417",
+    "created_at": "2026-11-19T14:40:55.000Z",
+    "display_text_range": [
+      10,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:40:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123426298072826063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1660586167807664129",
+          "start": 0,
+          "username": "ttttk567"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123426298072826063",
+    "in_reply_to_user_id": "1660586167807664129",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123348422547894417",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttttk567 中国的特产是傻逼\n教育水平决定了大部分人都没有什么认知能力和理解能力"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123004413862178816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZtRCjXcAAg3e3.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2123348422547894417",
+        "created_at": "2026-11-19T14:40:55.000Z",
+        "display_text_range": [
+          10,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:40:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123426298072826063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1660586167807664129",
+              "start": 0,
+              "username": "ttttk567"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123426298072826063",
+        "in_reply_to_user_id": "1660586167807664129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123348422547894417",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttttk567 中国的特产是傻逼\n教育水平决定了大部分人都没有什么认知能力和理解能力"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123004413862178816"
+          ],
+          "media_source_tweet_id": [
+            "2123004629810135356"
+          ]
+        },
+        "author_id": "1660586167807664129",
+        "conversation_id": "2123348422547894417",
+        "created_at": "2026-11-19T09:31:28.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:31:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123348422547894417"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/91ukJEKjQ1",
+              "end": 145,
+              "expanded_url": "https://x.com/litztsong/status/2123004629810135356/photo/1",
+              "media_key": "3_2123004413862178816",
+              "start": 122,
+              "url": "https://t.co/91ukJEKjQ1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123348422547894417",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123004413862178816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 533,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我靠我还是越想越气，到愤怒💢\n为什么有这么多莫名对陌生人充满恶意的人啊。明明什么都没有了解，就开始人身攻击。\n人类的同理心呢，人类的认知能力和逻辑呢？他们是完全没有这种东西吗\n\n为什么这些人不去想着让社会氛围更好一点。难道他们不在这个社会里吗 https://t.co/91ukJEKjQ1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2123426298072826063",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 655,
+          "following_count": 1122,
+          "like_count": 9498,
+          "listed_count": 0,
+          "media_count": 292,
+          "tweet_count": 2608
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-22T09:59:37.000Z",
+        "description": "INTP / AuDHD ？ 经常刷新在作死的边缘 🥕\nLife is a creation, not a discovery.\n博客https://t.co/loGk7ipBaR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "newmoon.space",
+                "end": 90,
+                "expanded_url": "http://www.newmoon.space",
+                "start": 67,
+                "url": "https://t.co/loGk7ipBaR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "newmoon.space",
+                "end": 23,
+                "expanded_url": "http://www.newmoon.space",
+                "start": 0,
+                "url": "https://t.co/loGk7ipBaR"
+              }
+            ]
+          }
+        },
+        "id": "1660586167807664129",
+        "is_identity_verified": false,
+        "location": "黑洞",
+        "most_recent_tweet_id": "2123411089258082636",
+        "name": "上弦月",
+        "pinned_tweet_id": "2039014252552523879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1660586167807664129/1760441422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066369584224198656/N9WKr45P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1056,
+          "following_count": 1765,
+          "like_count": 5115,
+          "listed_count": 1,
+          "media_count": 329,
+          "tweet_count": 1534
+        },
+        "url": "https://t.co/loGk7ipBaR",
+        "username": "ttttk567",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

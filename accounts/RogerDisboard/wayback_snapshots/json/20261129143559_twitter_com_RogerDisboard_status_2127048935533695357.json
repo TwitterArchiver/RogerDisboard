@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2127048935533695357",
+    "created_at": "2026-11-29T14:35:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:35:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127048935533695357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1390652924481527810",
+          "start": 3,
+          "username": "zqtlovekris99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127048935533695357",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126976415677743589",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zqtlovekris99: 《嘴脸》\n先抛开寒涟漪以前的争议不谈，老寒就差给他下跪磕头了，而且老寒本身在流动资金只有一千多的情况下还在坚持干救助，我不知道你岛姐为什么要因为五千块钱仅退款，五千对于一般人来说也确实不是一笔小钱，到底在破防什么？\n图一是图二里面截的，没找…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 350,
+        "media_key": "3_2126974893250293760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSIZW5bsAAdDsn.jpg",
+        "width": 389
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2126974893233434625",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSIZW1acAE6qHu.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2127048935533695357",
+        "created_at": "2026-11-29T14:35:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:35:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127048935533695357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1390652924481527810",
+              "start": 3,
+              "username": "zqtlovekris99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127048935533695357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126976415677743589",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zqtlovekris99: 《嘴脸》\n先抛开寒涟漪以前的争议不谈，老寒就差给他下跪磕头了，而且老寒本身在流动资金只有一千多的情况下还在坚持干救助，我不知道你岛姐为什么要因为五千块钱仅退款，五千对于一般人来说也确实不是一笔小钱，到底在破防什么？\n图一是图二里面截的，没找…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126974893250293760",
+            "3_2126974893233434625"
+          ]
+        },
+        "author_id": "1390652924481527810",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126976415677743589",
+        "created_at": "2026-11-29T09:47:49.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:47:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126976415677743589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y5MulmSGef",
+              "end": 152,
+              "expanded_url": "https://x.com/zqtlovekris99/status/2126976415677743589/photo/1",
+              "media_key": "3_2126974893250293760",
+              "start": 129,
+              "url": "https://t.co/Y5MulmSGef"
+            },
+            {
+              "display_url": "pic.x.com/Y5MulmSGef",
+              "end": 152,
+              "expanded_url": "https://x.com/zqtlovekris99/status/2126976415677743589/photo/2",
+              "media_key": "3_2126974893233434625",
+              "start": 129,
+              "url": "https://t.co/Y5MulmSGef"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126976415677743589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126974893250293760"
+          },
+          {
+            "media_key": "3_2126974893233434625"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4100,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "《嘴脸》\n先抛开寒涟漪以前的争议不谈，老寒就差给他下跪磕头了，而且老寒本身在流动资金只有一千多的情况下还在坚持干救助，我不知道你岛姐为什么要因为五千块钱仅退款，五千对于一般人来说也确实不是一笔小钱，到底在破防什么？\n图一是图二里面截的，没找到原图，不太清晰 https://t.co/Y5MulmSGef"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2127048935533695357",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 1187,
+          "like_count": 10048,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2784
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女喵，备用 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀回fo请私信谢谢喵 | 闺蜜 @richelieu_ego 🐱 @Citrus_amara",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 9,
+                "username": "Grtr_nk"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "richelieu_ego"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "Citrus_amara"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekotonbo1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/nekotonbo1",
+                "start": 0,
+                "url": "https://t.co/WeibacoXza"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "is_identity_verified": false,
+        "location": "求求你们多发点提问箱吧😭",
+        "most_recent_tweet_id": "2127022059876458752",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "2100121987654045882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390652924481527810/1759414168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14903,
+          "following_count": 1853,
+          "like_count": 26855,
+          "listed_count": 16,
+          "media_count": 6548,
+          "tweet_count": 30886
+        },
+        "url": "https://t.co/WeibacoXza",
+        "username": "zqtlovekris99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

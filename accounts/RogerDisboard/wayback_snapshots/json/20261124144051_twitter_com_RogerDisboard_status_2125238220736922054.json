@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125210004902797486",
+    "created_at": "2026-11-24T14:40:51.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:40:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125238220736922054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1966191605615841280",
+          "start": 0,
+          "username": "LiuZe77892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125238220736922054",
+    "in_reply_to_user_id": "1966191605615841280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125210004902797486",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LiuZe77892 拒绝绥靖政策！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 941,
+        "media_key": "3_2125209999399923712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5DPA9XMAA7prx.jpg",
+        "width": 1672
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125210004902797486",
+        "created_at": "2026-11-24T14:40:51.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:40:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125238220736922054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1966191605615841280",
+              "start": 0,
+              "username": "LiuZe77892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125238220736922054",
+        "in_reply_to_user_id": "1966191605615841280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125210004902797486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiuZe77892 拒绝绥靖政策！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125209999399923712"
+          ]
+        },
+        "author_id": "1966191605615841280",
+        "conversation_id": "2125210004902797486",
+        "created_at": "2026-11-24T12:48:44.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:48:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125210004902797486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/U7XQFjD0db",
+              "end": 129,
+              "expanded_url": "https://x.com/LiuZe77892/status/2125210004902797486/photo/1",
+              "media_key": "3_2125209999399923712",
+              "start": 106,
+              "url": "https://t.co/U7XQFjD0db"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125210004902797486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125209999399923712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 131,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我有一节翻译课\n课上的同学国籍不太相同\n有波兰的，乌克兰的，还有很多国家\n今天分组分到轴心国了\n一共四个人，德国，意大利，日本加上我。\n因为我英语最差，小组作业没做什么，他们让我上台发言…\n现在自杀还来得及吗？ https://t.co/U7XQFjD0db"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125238220736922054",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1163,
+          "like_count": 9763,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2680
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T17:26:44.000Z",
+        "description": "一个英国苦逼生物本科生，现任食指传令员",
+        "id": "1966191605615841280",
+        "is_identity_verified": false,
+        "location": "Aberdeen, Scotland",
+        "most_recent_tweet_id": "2125238202017415302",
+        "name": "我们的未来在哪",
+        "pinned_tweet_id": "2124587962813816882",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114745710662811648/bp64JS81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1943,
+          "following_count": 1975,
+          "like_count": 4958,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 3614
+        },
+        "url": "",
+        "username": "LiuZe77892",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125607358315598253",
+    "created_at": "2026-11-25T15:07:40.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:07:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125607358315598253"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/miomm0766/stat…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/miomm0766/status/2125546143501386012",
+          "start": 25,
+          "url": "https://t.co/5swSvX1SAv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125607358315598253",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125546143501386012",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "每天都是欠拟合然后过拟合+数据增强循环的生活…… https://t.co/5swSvX1SAv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2460,
+        "media_key": "3_2125546112077664256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX907WQaEAAMcB2.jpg",
+        "width": 3670
+      },
+      {
+        "height": 2704,
+        "media_key": "3_2125546132302618624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX908hmaYAA3_Pw.jpg",
+        "width": 3715
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125607358315598253",
+        "created_at": "2026-11-25T15:07:40.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:07:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125607358315598253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/miomm0766/stat…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/miomm0766/status/2125546143501386012",
+              "start": 25,
+              "url": "https://t.co/5swSvX1SAv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125607358315598253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125546143501386012",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "每天都是欠拟合然后过拟合+数据增强循环的生活…… https://t.co/5swSvX1SAv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125546112077664256",
+            "3_2125546132302618624"
+          ]
+        },
+        "author_id": "2093421878383947776",
+        "conversation_id": "2125546143501386012",
+        "created_at": "2026-11-25T11:04:26.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:04:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125546143501386012"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HpiIviyvUe",
+              "end": 34,
+              "expanded_url": "https://x.com/miomm0766/status/2125546143501386012/photo/1",
+              "media_key": "3_2125546112077664256",
+              "start": 11,
+              "url": "https://t.co/HpiIviyvUe"
+            },
+            {
+              "display_url": "pic.x.com/HpiIviyvUe",
+              "end": 34,
+              "expanded_url": "https://x.com/miomm0766/status/2125546143501386012/photo/2",
+              "media_key": "3_2125546132302618624",
+              "start": 11,
+              "url": "https://t.co/HpiIviyvUe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125546143501386012",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125546112077664256"
+          },
+          {
+            "media_key": "3_2125546132302618624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 47888,
+          "like_count": 381,
+          "quote_count": 3,
+          "reply_count": 24,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "把自己变成机器一样🤖 https://t.co/HpiIviyvUe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125607358315598253",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1173,
+          "like_count": 9907,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2722
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T19:36:24.000Z",
+        "description": "一个纯正的乐子人，ai 金融科技爱好者🤣\n\n严肃地不正经，持续更新",
+        "id": "2093421878383947776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125605236324897098",
+        "name": "mio",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093421878383947776/1791717054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093422616371757056/0DRLT-gA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11622,
+          "following_count": 7938,
+          "like_count": 49977,
+          "listed_count": 18,
+          "media_count": 895,
+          "tweet_count": 36620
+        },
+        "url": "",
+        "username": "miomm0766",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

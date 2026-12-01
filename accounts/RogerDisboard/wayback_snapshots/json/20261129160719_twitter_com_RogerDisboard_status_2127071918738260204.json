@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2127071918738260204",
+    "created_at": "2026-11-29T16:07:19.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:07:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127071918738260204"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LiuZe77892/sta…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/LiuZe77892/status/2127012518421807220",
+          "start": 9,
+          "url": "https://t.co/EaMrAfk2Fa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127071918738260204",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127012518421807220",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "现在是大套娃时代 https://t.co/EaMrAfk2Fa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2127071918738260204",
+        "created_at": "2026-11-29T16:07:19.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:07:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127071918738260204"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LiuZe77892/sta…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/LiuZe77892/status/2127012518421807220",
+              "start": 9,
+              "url": "https://t.co/EaMrAfk2Fa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127071918738260204",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127012518421807220",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在是大套娃时代 https://t.co/EaMrAfk2Fa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966191605615841280",
+        "conversation_id": "2127012518421807220",
+        "created_at": "2026-11-29T12:11:17.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127012518421807220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/actuallyxdd/st…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/actuallyxdd/status/2127011944423158039",
+              "start": 9,
+              "url": "https://t.co/JGLjH2pQhq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127012518421807220",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1595,
+          "like_count": 17,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127011944423158039",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在是大套娃时代 https://t.co/JGLjH2pQhq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2127071918738260204",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 677,
+          "following_count": 1194,
+          "like_count": 10069,
+          "listed_count": 0,
+          "media_count": 298,
+          "tweet_count": 2792
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T17:26:44.000Z",
+        "description": "一个英国苦逼生物本科生，现任食指传令员",
+        "id": "1966191605615841280",
+        "is_identity_verified": false,
+        "location": "Aberdeen, Scotland",
+        "most_recent_tweet_id": "2127071853671854411",
+        "name": "我们的未来在哪",
+        "pinned_tweet_id": "2124587962813816882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966191605615841280/1795779666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114745710662811648/bp64JS81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2725,
+          "following_count": 2777,
+          "like_count": 12428,
+          "listed_count": 1,
+          "media_count": 204,
+          "tweet_count": 8881
+        },
+        "url": "",
+        "username": "LiuZe77892",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

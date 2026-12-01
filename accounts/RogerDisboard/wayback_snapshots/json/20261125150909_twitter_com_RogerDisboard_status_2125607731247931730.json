@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125411215983673553",
+    "created_at": "2026-11-25T15:09:09.000Z",
+    "display_text_range": [
+      12,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:09:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125607731247931730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1966191605615841280",
+          "start": 0,
+          "username": "LiuZe77892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125607731247931730",
+    "in_reply_to_user_id": "1966191605615841280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125411215983673553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LiuZe77892 仇恨之书新加了一页\n但是没有矮人够得到新加的一页了\n所以上面什么都没写"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 941,
+        "media_key": "3_2125410683126726657",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX75wWGWwAEfX3b.jpg",
+        "width": 1672
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125411215983673553",
+        "created_at": "2026-11-25T15:09:09.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:09:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125607731247931730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1966191605615841280",
+              "start": 0,
+              "username": "LiuZe77892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125607731247931730",
+        "in_reply_to_user_id": "1966191605615841280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125411215983673553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiuZe77892 仇恨之书新加了一页\n但是没有矮人够得到新加的一页了\n所以上面什么都没写"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125410683126726657"
+          ]
+        },
+        "author_id": "1966191605615841280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125411215983673553",
+        "created_at": "2026-11-25T02:08:16.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:08:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125411215983673553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uUjl4p5dbd",
+              "end": 151,
+              "expanded_url": "https://x.com/LiuZe77892/status/2125411215983673553/photo/1",
+              "media_key": "3_2125410683126726657",
+              "start": 128,
+              "url": "https://t.co/uUjl4p5dbd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125411215983673553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125410683126726657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "矮人笑话：\n1. 成吉思汗穿越异世界后，由于还坚守着低于车轮者不杀的理念，被矮人认为是不杀俘虏的贤王。\n\n2. 矮人国里，果酒远没麦酒畅销，因为矮人们够不到果子。\n\n3. 以前的护甲本来最多只有一个护心镜，直到矮人和其他国家发起了战争才多了护腿。\n\n4. 矮人玩家玩游戏时喜欢选择萝莉角色，因为这是唯一一种没他们高的角色。\n\n5. 矮人说他们的弓箭能射两百步远。\n\n精灵说他们的弓箭能射一百步远。\n\n巨龙说精灵的弓箭射程更远。\n\n读心妖怪说没有一个人在说谎。\n\n6. 矮人的著名学者比人类著名学者更多。\n因为矮人更容易解锁著作等身的成就。\n\n7.精灵族派遣使者出使矮人王国。矮人王国为了羞辱精灵使者，要求他只能从城墙正大门进入。\n\n精灵使者拒绝了这个无礼的要求，改从矮人城墙上翻墙而过。\n\n8.在异世界，人类王国有一位精灵法师。国王听说他才学出众，便聘请他担任大皇子的魔法老师。\n\n然而，大皇子生性残暴，以肘人为乐，宫里的太监们都对他避之不及。\n\n精灵法师接到任命后十分为难，于是前去请教王国的贤者。\n\n贤者听后，给他讲了一个故事：\n\n「你见过矮人吗？矮人贪财，最喜欢拦路打劫。他们经常成群结队地挥舞斧头，试图阻挡路上的马车，想要拦住前进的车轮，却不知道自己根本无能为力。」\n\n「这是因为他们太看重自己那点微不足道的力量了。你可要小心，千万不要像矮人当车一样，主动去触犯他！」\n\n精灵法师听后恍然大悟，当夜便收拾行李，逃离了人类王国。\n\n而另一位不怕死的矮人法师接受了国王的任命。\n\n没过多久，大皇子因为肘不到他，生气地一脚把他踩扁了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 482,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "矮人笑话：\n1. 成吉思汗穿越异世界后，由于还坚守着低于车轮者不杀的理念，被矮人认为是不杀俘虏的贤王。\n\n2. 矮人国里，果酒远没麦酒畅销，因为矮人们够不到果子。\n\n3. 以前的护甲本来最多只有一个护心镜，直到矮人和其他国家发起了战争才多了护腿。\n\n4. https://t.co/uUjl4p5dbd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125607731247931730",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1173,
+          "like_count": 9907,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2723
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T17:26:44.000Z",
+        "description": "一个英国苦逼生物本科生，现任食指传令员",
+        "id": "1966191605615841280",
+        "is_identity_verified": false,
+        "location": "Aberdeen, Scotland",
+        "most_recent_tweet_id": "2125607731784733123",
+        "name": "我们的未来在哪",
+        "pinned_tweet_id": "2124587962813816882",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114745710662811648/bp64JS81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2140,
+          "following_count": 2161,
+          "like_count": 6516,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 4783
+        },
+        "url": "",
+        "username": "LiuZe77892",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

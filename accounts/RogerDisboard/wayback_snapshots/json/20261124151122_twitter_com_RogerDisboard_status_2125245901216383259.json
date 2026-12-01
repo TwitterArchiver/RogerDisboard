@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125121494321881088"
+      ],
+      "media_source_tweet_id": [
+        "2125144896038465865"
+      ]
+    },
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125245901216383259",
+    "created_at": "2026-11-24T15:11:22.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:11:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125245901216383259"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1507396901594820608",
+          "start": 3,
+          "username": "hgds0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GK5wpWh6zc",
+          "end": 50,
+          "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/1",
+          "media_key": "3_2125121494321881088",
+          "start": 27,
+          "url": "https://t.co/GK5wpWh6zc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125245901216383259",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125121494321881088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125144896038465865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hgds0: 太好了，原来我是这么好吃的东西 https://t.co/GK5wpWh6zc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2125121494321881088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3yvV2aYAAD7IW.jpg",
+        "width": 815
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2125121500156198913",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3yvrlbAAEKUR4.jpg",
+        "width": 815
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2125121509899505664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3ywP4aEAAcpue.jpg",
+        "width": 815
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2125121520158830592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3yw2Ga8AAZnCM.jpg",
+        "width": 815
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125121494321881088"
+          ],
+          "media_source_tweet_id": [
+            "2125144896038465865"
+          ]
+        },
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125245901216383259",
+        "created_at": "2026-11-24T15:11:22.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:11:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125245901216383259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1507396901594820608",
+              "start": 3,
+              "username": "hgds0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GK5wpWh6zc",
+              "end": 50,
+              "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/1",
+              "media_key": "3_2125121494321881088",
+              "start": 27,
+              "url": "https://t.co/GK5wpWh6zc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125245901216383259",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125121494321881088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125144896038465865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hgds0: 太好了，原来我是这么好吃的东西 https://t.co/GK5wpWh6zc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125121494321881088",
+            "3_2125121500156198913",
+            "3_2125121509899505664",
+            "3_2125121520158830592"
+          ]
+        },
+        "author_id": "1507396901594820608",
+        "conversation_id": "2125144896038465865",
+        "created_at": "2026-11-24T08:30:01.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125144896038465865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GK5wpWh6zc",
+              "end": 39,
+              "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/1",
+              "media_key": "3_2125121494321881088",
+              "start": 16,
+              "url": "https://t.co/GK5wpWh6zc"
+            },
+            {
+              "display_url": "pic.x.com/GK5wpWh6zc",
+              "end": 39,
+              "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/2",
+              "media_key": "3_2125121500156198913",
+              "start": 16,
+              "url": "https://t.co/GK5wpWh6zc"
+            },
+            {
+              "display_url": "pic.x.com/GK5wpWh6zc",
+              "end": 39,
+              "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/3",
+              "media_key": "3_2125121509899505664",
+              "start": 16,
+              "url": "https://t.co/GK5wpWh6zc"
+            },
+            {
+              "display_url": "pic.x.com/GK5wpWh6zc",
+              "end": 39,
+              "expanded_url": "https://x.com/hgds0/status/2125144896038465865/photo/4",
+              "media_key": "3_2125121520158830592",
+              "start": 16,
+              "url": "https://t.co/GK5wpWh6zc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125144896038465865",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125121494321881088"
+          },
+          {
+            "media_key": "3_2125121500156198913"
+          },
+          {
+            "media_key": "3_2125121509899505664"
+          },
+          {
+            "media_key": "3_2125121520158830592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 110,
+          "impression_count": 25582,
+          "like_count": 761,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "太好了，原来我是这么好吃的东西 https://t.co/GK5wpWh6zc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125245901216383259",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1164,
+          "like_count": 9806,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2690
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-25T16:40:26.000Z",
+        "description": "接受投稿 过稿即回复 /部分作品搬运 侵删",
+        "id": "1507396901594820608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125217212646740049",
+        "name": "恋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1507396901594820608/1730777810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1853640703144046592/OC2mQ87G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96089,
+          "following_count": 2277,
+          "like_count": 45374,
+          "listed_count": 149,
+          "media_count": 4851,
+          "tweet_count": 9378
+        },
+        "url": "",
+        "username": "hgds0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

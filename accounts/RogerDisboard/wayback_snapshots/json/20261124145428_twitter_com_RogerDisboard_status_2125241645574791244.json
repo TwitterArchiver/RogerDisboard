@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125241645574791244",
+    "created_at": "2026-11-24T14:54:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:54:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125241645574791244"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "4313176880",
+          "start": 3,
+          "username": "Hoshino_fuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125241645574791244",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124733719999340841",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hoshino_fuji: 中国真的挺割裂呢\n\n我在网上说，羡慕日本高中生的生活\n\n有网友说：你只是羡慕动漫罢了\n\n我：不要求别的，我只想早上八点上学，下午18：00左右放学，没有晚自习，没有早读和晨操，社团可以正常举办，老师不打骂学生就够了\n\n网友：中国也有啊\n\n我：…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125241645574791244",
+        "created_at": "2026-11-24T14:54:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:54:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125241645574791244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "4313176880",
+              "start": 3,
+              "username": "Hoshino_fuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125241645574791244",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124733719999340841",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hoshino_fuji: 中国真的挺割裂呢\n\n我在网上说，羡慕日本高中生的生活\n\n有网友说：你只是羡慕动漫罢了\n\n我：不要求别的，我只想早上八点上学，下午18：00左右放学，没有晚自习，没有早读和晨操，社团可以正常举办，老师不打骂学生就够了\n\n网友：中国也有啊\n\n我：…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4313176880",
+        "conversation_id": "2124733719999340841",
+        "created_at": "2026-11-23T05:16:09.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:16:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124733719999340841"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124733719999340841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "中国真的挺割裂呢\n\n我在网上说，羡慕日本高中生的生活\n\n有网友说：你只是羡慕动漫罢了\n\n我：不要求别的，我只想早上八点上学，下午18：00左右放学，没有晚自习，没有早读和晨操，社团可以正常举办，老师不打骂学生就够了\n\n网友：中国也有啊\n\n我：刚刚我所叙述的，就是我眼中的中国学校啊，我亲身经历的\n\n网友和我吵起来了\n\n我们之间有一道厚厚的墙壁\n\n我经历的中国像地狱，因此我把它描绘成地狱，加以憎恨\n\n他们经历的中国像正常世界，因此当我描绘「地狱」的时候，他们觉得我在造谣\n\n但是这确实是我经历的中国"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 133664,
+          "like_count": 1720,
+          "quote_count": 3,
+          "reply_count": 241,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "中国真的挺割裂呢\n\n我在网上说，羡慕日本高中生的生活\n\n有网友说：你只是羡慕动漫罢了\n\n我：不要求别的，我只想早上八点上学，下午18：00左右放学，没有晚自习，没有早读和晨操，社团可以正常举办，老师不打骂学生就够了\n\n网友：中国也有啊\n\n我：刚刚我所叙述的，就是我眼中的中国学校啊，我亲身经历的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125241645574791244",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1163,
+          "like_count": 9781,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2686
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜Minecraft Launcher Dev｜My beloved @nationalpurevf4｜Luv NASA｜ love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@xiaoteng___ ｜只想要你听到我 ｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 56,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "xiaoteng___"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/hoshinofuji",
+                "end": 23,
+                "expanded_url": "https://github.com/hoshinofuji",
+                "start": 0,
+                "url": "https://t.co/7v91E5fxFL"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2125231388224028906",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6477,
+          "following_count": 1388,
+          "like_count": 5159,
+          "listed_count": 7,
+          "media_count": 847,
+          "tweet_count": 3131
+        },
+        "url": "https://t.co/7v91E5fxFL",
+        "username": "Hoshino_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

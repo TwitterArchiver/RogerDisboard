@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2126906644986773849",
+    "created_at": "2026-11-29T05:10:34.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:10:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126906644986773849"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1390652924481527810",
+          "start": 3,
+          "username": "zqtlovekris99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126906644986773849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126892910331465912",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zqtlovekris99: 寒涟漪至少有事是真上呢，本来积蓄就不多还救助别人，救助过很多人，而且出什么事不管真的假的都会积极回应，不管是道歉还是滑跪还是洗白至少有个回应\n\n但是你牢岛呢，故意跟tyw炒作，让推上这帮年龄没他一半的小傻子以为他被tyw忽悠了又去可怜他了，…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 641,
+        "media_key": "3_2126768966811168768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPNG3IasAAHxEJ.jpg",
+        "width": 1161
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2126906644986773849",
+        "created_at": "2026-11-29T05:10:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126906644986773849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1390652924481527810",
+              "start": 3,
+              "username": "zqtlovekris99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126906644986773849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126892910331465912",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zqtlovekris99: 寒涟漪至少有事是真上呢，本来积蓄就不多还救助别人，救助过很多人，而且出什么事不管真的假的都会积极回应，不管是道歉还是滑跪还是洗白至少有个回应\n\n但是你牢岛呢，故意跟tyw炒作，让推上这帮年龄没他一半的小傻子以为他被tyw忽悠了又去可怜他了，…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126768966811168768"
+          ]
+        },
+        "author_id": "1390652924481527810",
+        "conversation_id": "2126892910331465912",
+        "created_at": "2026-11-29T04:16:00.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126892910331465912"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/60LLvZUpEQ",
+              "end": 157,
+              "expanded_url": "https://x.com/zqtlovekris99/status/2126892910331465912/photo/1",
+              "media_key": "3_2126768966811168768",
+              "start": 134,
+              "url": "https://t.co/60LLvZUpEQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126892910331465912",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126768966811168768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "寒涟漪至少有事是真上呢，本来积蓄就不多还救助别人，救助过很多人，而且出什么事不管真的假的都会积极回应，不管是道歉还是滑跪还是洗白至少有个回应\n\n但是你牢岛呢，故意跟tyw炒作，让推上这帮年龄没他一半的小傻子以为他被tyw忽悠了又去可怜他了，属于是被人卖了还给人数钱。\n给自己凹人设说给寒涟漪「狠狠打钱」，结果老寒说就几年前给了5k直接给他整破防，还让老寒退钱，那既然你都觉得这是小钱了还让人退干嘛呀。还没变成女的呢倒是把小仙女那套仅退款精神给学透彻了。\n\n然后现在大家都开始声讨他了，咱岛哥姐也是一句话不回的哈，继续在那卖惨发癫并说不需要蹭「你们跨性别」的热度。哈哈这波是把小岛当跨性别精神领袖的集体被本人背刺了。🤣👉\n\n不需要蹭跨性别热度也蹭了多回了，还差这一回吗？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2902,
+          "like_count": 49,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "寒涟漪至少有事是真上呢，本来积蓄就不多还救助别人，救助过很多人，而且出什么事不管真的假的都会积极回应，不管是道歉还是滑跪还是洗白至少有个回应\n\n但是你牢岛呢，故意跟tyw炒作，让推上这帮年龄没他一半的小傻子以为他被tyw忽悠了又去可怜他了，属于是被人卖了还给人数钱。 https://t.co/60LLvZUpEQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2126906644986773849",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 1184,
+          "like_count": 10033,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2781
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女喵，备用 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀回fo请私信谢谢喵 | 闺蜜 @richelieu_ego 🐱 @Citrus_amara",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 9,
+                "username": "Grtr_nk"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "richelieu_ego"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "Citrus_amara"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekotonbo1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/nekotonbo1",
+                "start": 0,
+                "url": "https://t.co/WeibacoXza"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "is_identity_verified": false,
+        "location": "求求你们多发点提问箱吧😭",
+        "most_recent_tweet_id": "2126892910331465912",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "2100121987654045882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390652924481527810/1759414168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14889,
+          "following_count": 1851,
+          "like_count": 26832,
+          "listed_count": 16,
+          "media_count": 6546,
+          "tweet_count": 30856
+        },
+        "url": "https://t.co/WeibacoXza",
+        "username": "zqtlovekris99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127071613258776577",
+        "3_2127071613262966785"
+      ]
+    },
+    "author_id": "1946593949180993536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127071620858773943",
+    "created_at": "2026-11-29T16:06:08.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:06:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127071620858773943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1691382703654883328",
+          "start": 1,
+          "username": "Deadsoul790"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nCjNAQ805h",
+          "end": 67,
+          "expanded_url": "https://x.com/RogerDisboard/status/2127071620858773943/photo/1",
+          "media_key": "3_2127071613258776577",
+          "start": 44,
+          "url": "https://t.co/nCjNAQ805h"
+        },
+        {
+          "display_url": "pic.x.com/nCjNAQ805h",
+          "end": 67,
+          "expanded_url": "https://x.com/RogerDisboard/status/2127071620858773943/photo/2",
+          "media_key": "3_2127071613262966785",
+          "start": 44,
+          "url": "https://t.co/nCjNAQ805h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127071620858773943",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127071613258776577"
+      },
+      {
+        "media_key": "3_2127071613262966785"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "和@Deadsoul790继续爬塔\n终于见到A10建筑师\n展示大衣白嫖两个精英的实力（ https://t.co/nCjNAQ805h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 750,
+        "media_key": "3_2127071613258776577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYTgXNAbQAEVhvU.jpg",
+        "width": 1200
+      },
+      {
+        "height": 750,
+        "media_key": "3_2127071613262966785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYTgXNBbMAExU2e.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127071613258776577",
+            "3_2127071613262966785"
+          ]
+        },
+        "author_id": "1946593949180993536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127071620858773943",
+        "created_at": "2026-11-29T16:06:08.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:06:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127071620858773943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1691382703654883328",
+              "start": 1,
+              "username": "Deadsoul790"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nCjNAQ805h",
+              "end": 67,
+              "expanded_url": "https://x.com/RogerDisboard/status/2127071620858773943/photo/1",
+              "media_key": "3_2127071613258776577",
+              "start": 44,
+              "url": "https://t.co/nCjNAQ805h"
+            },
+            {
+              "display_url": "pic.x.com/nCjNAQ805h",
+              "end": 67,
+              "expanded_url": "https://x.com/RogerDisboard/status/2127071620858773943/photo/2",
+              "media_key": "3_2127071613262966785",
+              "start": 44,
+              "url": "https://t.co/nCjNAQ805h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127071620858773943",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127071613258776577"
+          },
+          {
+            "media_key": "3_2127071613262966785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "和@Deadsoul790继续爬塔\n终于见到A10建筑师\n展示大衣白嫖两个精英的实力（ https://t.co/nCjNAQ805h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2127071620858773943",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 677,
+          "following_count": 1194,
+          "like_count": 10066,
+          "listed_count": 0,
+          "media_count": 298,
+          "tweet_count": 2790
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T09:34:12.000Z",
+        "description": "@livingthing790\nFait accompli and checkmate.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 0,
+                "username": "livingthing790"
+              }
+            ]
+          }
+        },
+        "id": "1691382703654883328",
+        "is_identity_verified": false,
+        "location": "In your dream",
+        "most_recent_tweet_id": "2127046613717963026",
+        "name": "SouL",
+        "pinned_tweet_id": "2051254814089306545",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691382703654883328/1745382405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045101732326436864/AAWpmd-v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 374,
+          "like_count": 359,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 1041
+        },
+        "url": "",
+        "username": "Deadsoul790",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

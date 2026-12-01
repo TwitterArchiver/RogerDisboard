@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2118356397855531011",
+    "created_at": "2026-11-05T14:54:57.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T15:54:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118356397855531011"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/x0w0xagggg/sta…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/x0w0xagggg/status/2118322626301219064",
+          "start": 24,
+          "url": "https://t.co/wi5ZlkUTyB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118356397855531011",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118322626301219064",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请珍惜推上每一个秒回复的人，因为他可能非常孤独 https://t.co/wi5ZlkUTyB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2118356397855531011",
+        "created_at": "2026-11-05T14:54:57.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:54:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118356397855531011"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/x0w0xagggg/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/x0w0xagggg/status/2118322626301219064",
+              "start": 24,
+              "url": "https://t.co/wi5ZlkUTyB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118356397855531011",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118322626301219064",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请珍惜推上每一个秒回复的人，因为他可能非常孤独 https://t.co/wi5ZlkUTyB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1896815835320348672",
+        "conversation_id": "2118322626301219064",
+        "created_at": "2026-11-05T12:40:45.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:40:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118322626301219064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kana_satsushou…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/kana_satsushou/status/2118271891781960004",
+              "start": 24,
+              "url": "https://t.co/tvQCxUdWnb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118322626301219064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118271891781960004",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请珍惜推上每一个秒回复的人，因为他可能非常孤独 https://t.co/tvQCxUdWnb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2118356397855531011",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 627,
+          "following_count": 1079,
+          "like_count": 9273,
+          "listed_count": 0,
+          "media_count": 290,
+          "tweet_count": 2541
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-04T06:52:02.000Z",
+        "description": "异环（NTE）白毛爱好者，超喜欢残虹和曳尔沐，目前已满凸， 也是芙宁娜的忠实粉丝。\n补充1：在玩《鸣潮》、《异环》、《明日方舟终末地》和《绝地潜在兵2》。\n补充2：鸣潮坎特雷拉6+1，心月狐5+2。\n异环（NTE）：浔6+1，残虹6+3，黑羽6+2，曳尔沐6+1",
+        "id": "1896815835320348672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118325730442698964",
+        "name": "克兰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1896815835320348672/1793780324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111820078648020992/8yUABPlZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 51,
+          "like_count": 398,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 462
+        },
+        "url": "",
+        "username": "x0w0xagggg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

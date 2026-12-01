@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125242533395808504",
+    "created_at": "2026-11-24T14:57:59.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:57:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125242533395808504"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2124470891992240128",
+          "start": 3,
+          "username": "SiLashadowlight"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125242533395808504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124913774742458600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SiLashadowlight: 推特给那些要对自己做出伤害性行为的帖子十倍推流，但如果给他们日常推流多一些，朋友多一些，会不会根本就不会有这些帖子呢？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125242533395808504",
+        "created_at": "2026-11-24T14:57:59.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125242533395808504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2124470891992240128",
+              "start": 3,
+              "username": "SiLashadowlight"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125242533395808504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124913774742458600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SiLashadowlight: 推特给那些要对自己做出伤害性行为的帖子十倍推流，但如果给他们日常推流多一些，朋友多一些，会不会根本就不会有这些帖子呢？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124470891992240128",
+        "conversation_id": "2124913774742458600",
+        "created_at": "2026-11-23T17:11:37.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:11:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124913774742458600"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124913774742458600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1742,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "推特给那些要对自己做出伤害性行为的帖子十倍推流，但如果给他们日常推流多一些，朋友多一些，会不会根本就不会有这些帖子呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125242533395808504",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1164,
+          "like_count": 9786,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2688
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T11:53:16.000Z",
+        "description": "sw偏s  09 友好的家伙 无心理疾病 可能比较温柔？\n男 喜欢可爱礼貌的小男生小女生\n是腿控\n6~12pm.时常在线",
+        "id": "2124470891992240128",
+        "is_identity_verified": false,
+        "location": " Vertex of chaos",
+        "most_recent_tweet_id": "2125224542239093059",
+        "name": "暗光",
+        "pinned_tweet_id": "2124543261243212174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124470891992240128/1795352939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124895535660404736/6naSbS9R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 83,
+          "like_count": 439,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 297
+        },
+        "url": "",
+        "username": "SiLashadowlight",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

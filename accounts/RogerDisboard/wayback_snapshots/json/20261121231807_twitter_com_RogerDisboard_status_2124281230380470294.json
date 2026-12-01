@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2124179472895426772",
+    "created_at": "2026-11-21T23:18:07.000Z",
+    "display_text_range": [
+      17,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T00:18:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124281230380470294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "763019006",
+          "start": 0,
+          "username": "cinthiafabiolar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124281230380470294",
+    "in_reply_to_user_id": "763019006",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124258440105369829",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cinthiafabiolar 其实玩的是纯种报社卡组（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2124179472895426772",
+        "created_at": "2026-11-21T23:18:07.000Z",
+        "display_text_range": [
+          17,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:18:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124281230380470294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "763019006",
+              "start": 0,
+              "username": "cinthiafabiolar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124281230380470294",
+        "in_reply_to_user_id": "763019006",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124258440105369829",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cinthiafabiolar 其实玩的是纯种报社卡组（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "763019006",
+        "conversation_id": "2124179472895426772",
+        "created_at": "2026-11-21T21:47:33.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T22:47:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124258440105369829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1946593949180993536",
+              "start": 0,
+              "username": "RogerDisboard"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124258440105369829",
+        "in_reply_to_user_id": "1946593949180993536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124179472895426772",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RogerDisboard 除了卡通之外其实其他的都不太行w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2124281230380470294",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 664,
+          "following_count": 1148,
+          "like_count": 9635,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2645
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-17T04:54:07.000Z",
+        "description": "这里是雪梨哦~ 喜欢oc创作/文学/特摄/游戏王/咒术回战/魔裁/魂类游戏/JRPG/日轻/神秘学，喜欢发碎碎念，负能量爆棚，会一点小编程，互fo必回，希望能被人发现(⑅˃◡˂⑅)\n如果愿意和雪梨说话的话，雪梨什么都会做的 o(╥﹏╥)o",
+        "id": "763019006",
+        "is_identity_verified": false,
+        "location": "465亿光年外",
+        "most_recent_tweet_id": "2124258440105369829",
+        "name": "月代雪梨🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/763019006/1788105589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094090222661431296/7XvmPxus_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 727,
+          "following_count": 615,
+          "like_count": 1546,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 1433
+        },
+        "url": "",
+        "username": "cinthiafabiolar",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

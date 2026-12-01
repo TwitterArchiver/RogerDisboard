@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2121975975470825807",
+    "created_at": "2026-11-15T14:37:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:37:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121975975470825807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1843201902550634496",
+          "start": 3,
+          "username": "LwrDHYyuxR22499"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121975975470825807",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 56
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121624118038876554",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LwrDHYyuxR22499: 今天收到了牧鸢在看守所寄出来的信件，第一页是写给我的……一些肉麻的问候，第二页，应他本人要求公开。他的字写的真不好看，就像他本人一样直率大条。\n他依旧在关心着大家和反网戒的事业，希望这些不会因为他暂时的离开而停滞。\n另外，对他接手了却半…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1700,
+        "media_key": "3_2121624092516524032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGF3w1boAAFogI.jpg",
+        "width": 1280
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121624102935117824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGF4XpawAAXjUU.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2121975975470825807",
+        "created_at": "2026-11-15T14:37:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:37:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121975975470825807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1843201902550634496",
+              "start": 3,
+              "username": "LwrDHYyuxR22499"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121975975470825807",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121624118038876554",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LwrDHYyuxR22499: 今天收到了牧鸢在看守所寄出来的信件，第一页是写给我的……一些肉麻的问候，第二页，应他本人要求公开。他的字写的真不好看，就像他本人一样直率大条。\n他依旧在关心着大家和反网戒的事业，希望这些不会因为他暂时的离开而停滞。\n另外，对他接手了却半…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121624092516524032",
+            "3_2121624102935117824"
+          ]
+        },
+        "author_id": "1843201902550634496",
+        "conversation_id": "2121624118038876554",
+        "created_at": "2026-11-14T15:19:42.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:19:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121624118038876554"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kL7quqBlEM",
+              "end": 154,
+              "expanded_url": "https://x.com/LwrDHYyuxR22499/status/2121624118038876554/photo/1",
+              "media_key": "3_2121624092516524032",
+              "start": 131,
+              "url": "https://t.co/kL7quqBlEM"
+            },
+            {
+              "display_url": "pic.x.com/kL7quqBlEM",
+              "end": 154,
+              "expanded_url": "https://x.com/LwrDHYyuxR22499/status/2121624118038876554/photo/2",
+              "media_key": "3_2121624102935117824",
+              "start": 131,
+              "url": "https://t.co/kL7quqBlEM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121624118038876554",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121624092516524032"
+          },
+          {
+            "media_key": "3_2121624102935117824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 25761,
+          "like_count": 545,
+          "quote_count": 8,
+          "reply_count": 33,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "今天收到了牧鸢在看守所寄出来的信件，第一页是写给我的……一些肉麻的问候，第二页，应他本人要求公开。他的字写的真不好看，就像他本人一样直率大条。\n他依旧在关心着大家和反网戒的事业，希望这些不会因为他暂时的离开而停滞。\n另外，对他接手了却半途消失的工作感到很抱歉。 https://t.co/kL7quqBlEM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2121975975470825807",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 656,
+          "following_count": 1124,
+          "like_count": 9496,
+          "listed_count": 0,
+          "media_count": 292,
+          "tweet_count": 2595
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-07T08:09:22.000Z",
+        "description": "一名独立调查人，反扭转救援信息战主力、体系化反扭设计者，反邪教，反家暴\n曾受邀BBC Eye联合调查曝光违规机构，个案不定期登刊央视、东方卫视、中华网、半月谈以及各大新闻媒体。\n斩获2026年度新闻界🥇卓越奖\n最大的愿望是中国老百姓都能过上好日子",
+        "id": "1843201902550634496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121640618804015383",
+        "name": "牧鸢",
+        "pinned_tweet_id": "1999309621845254386",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843201902550634496/1728288725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079781229529022464/zTPOeSt6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8206,
+          "following_count": 3360,
+          "like_count": 4905,
+          "listed_count": 20,
+          "media_count": 615,
+          "tweet_count": 4174
+        },
+        "url": "",
+        "username": "LwrDHYyuxR22499",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

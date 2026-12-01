@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125933737045360640"
+      ],
+      "media_source_tweet_id": [
+        "2125933766908481572"
+      ]
+    },
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125985654257676785",
+    "created_at": "2026-11-26T16:10:53.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T17:10:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125985654257676785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2093421878383947776",
+          "start": 3,
+          "username": "miomm0766"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/I5T1YCE6r1",
+          "end": 44,
+          "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/1",
+          "media_key": "3_2125933737045360640",
+          "start": 21,
+          "url": "https://t.co/I5T1YCE6r1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125985654257676785",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125933737045360640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125933766908481572",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miomm0766: 不管什么样 https://t.co/I5T1YCE6r1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1272,
+        "media_key": "3_2125933737045360640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVeFybgAA8S-_.jpg",
+        "width": 850
+      },
+      {
+        "height": 1275,
+        "media_key": "3_2125933745031270400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVejia0AApxZy.jpg",
+        "width": 850
+      },
+      {
+        "height": 1275,
+        "media_key": "3_2125933752182550528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVe-LasAA73uA.jpg",
+        "width": 850
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2125933759602302976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVfZ0bIAA-vp0.jpg",
+        "width": 806
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125933737045360640"
+          ],
+          "media_source_tweet_id": [
+            "2125933766908481572"
+          ]
+        },
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125985654257676785",
+        "created_at": "2026-11-26T16:10:53.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:10:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125985654257676785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2093421878383947776",
+              "start": 3,
+              "username": "miomm0766"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 44,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/1",
+              "media_key": "3_2125933737045360640",
+              "start": 21,
+              "url": "https://t.co/I5T1YCE6r1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125985654257676785",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125933737045360640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125933766908481572",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miomm0766: 不管什么样 https://t.co/I5T1YCE6r1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125933737045360640",
+            "3_2125933745031270400",
+            "3_2125933752182550528",
+            "3_2125933759602302976"
+          ]
+        },
+        "author_id": "2093421878383947776",
+        "conversation_id": "2125933766908481572",
+        "created_at": "2026-11-26T12:44:42.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125933766908481572"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/1",
+              "media_key": "3_2125933737045360640",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/2",
+              "media_key": "3_2125933745031270400",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/3",
+              "media_key": "3_2125933752182550528",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/4",
+              "media_key": "3_2125933759602302976",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125933766908481572",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125933737045360640"
+          },
+          {
+            "media_key": "3_2125933745031270400"
+          },
+          {
+            "media_key": "3_2125933752182550528"
+          },
+          {
+            "media_key": "3_2125933759602302976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 20716,
+          "like_count": 366,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "不管什么样 https://t.co/I5T1YCE6r1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125985654257676785",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 674,
+          "following_count": 1180,
+          "like_count": 9977,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2759
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T19:36:24.000Z",
+        "description": "一个纯正的乐子人，ai 金融科技爱好者🤣\n\n严肃地不正经，持续更新",
+        "id": "2093421878383947776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125983592048464028",
+        "name": "mio",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093421878383947776/1791717054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093422616371757056/0DRLT-gA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11658,
+          "following_count": 7960,
+          "like_count": 50551,
+          "listed_count": 19,
+          "media_count": 901,
+          "tweet_count": 36934
+        },
+        "url": "",
+        "username": "miomm0766",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

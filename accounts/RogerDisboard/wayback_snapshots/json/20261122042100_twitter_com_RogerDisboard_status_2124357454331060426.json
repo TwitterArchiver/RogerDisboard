@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2124319631217463381",
+    "created_at": "2026-11-22T04:21:00.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:21:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124357454331060426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1510195720137023499",
+          "start": 0,
+          "username": "dokuhakuCase"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124357454331060426",
+    "in_reply_to_user_id": "1510195720137023499",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124319631217463381",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dokuhakuCase 😢\n抱抱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2124319631217463381",
+        "created_at": "2026-11-22T04:21:00.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:21:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124357454331060426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1510195720137023499",
+              "start": 0,
+              "username": "dokuhakuCase"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124357454331060426",
+        "in_reply_to_user_id": "1510195720137023499",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124319631217463381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dokuhakuCase 😢\n抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1510195720137023499",
+        "conversation_id": "2124319631217463381",
+        "created_at": "2026-11-22T01:50:42.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T02:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124319631217463381"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124319631217463381",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 175,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "以前认识的推u火了之后把我单取了🥲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2124357454331060426",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 663,
+          "following_count": 1147,
+          "like_count": 9650,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2650
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-02T10:01:43.000Z",
+        "description": "彼氏@HaisenMinoki｜日本語を勉強しています。\nチュウニズム/アークナイツ/エンドフィールド\n鍵垢@dkhkhk_sub",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "HaisenMinoki"
+              },
+              {
+                "end": 65,
+                "start": 54,
+                "username": "dkhkhk_sub"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arethusa07",
+                "end": 23,
+                "expanded_url": "https://ngl.link/arethusa07",
+                "start": 0,
+                "url": "https://t.co/tyDMuoRJuJ"
+              }
+            ]
+          }
+        },
+        "id": "1510195720137023499",
+        "is_identity_verified": false,
+        "location": "シビュラ精霊記",
+        "most_recent_tweet_id": "2124339734285889935",
+        "name": "どくはく箱",
+        "pinned_tweet_id": "2084695587077669238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510195720137023499/1786169447",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124319486153265152/Js_s5zKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 1063,
+          "like_count": 23038,
+          "listed_count": 1,
+          "media_count": 425,
+          "tweet_count": 3827
+        },
+        "url": "https://t.co/tyDMuoRJuJ",
+        "username": "dokuhakuCase",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

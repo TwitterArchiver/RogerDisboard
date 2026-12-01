@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125436488879878462",
+    "created_at": "2026-11-25T14:48:06.000Z",
+    "display_text_range": [
+      12,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:48:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125602434840178852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1966191605615841280",
+          "start": 0,
+          "username": "LiuZe77892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125602434840178852",
+    "in_reply_to_user_id": "1966191605615841280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125436488879878462",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LiuZe77892 12号罪人永远都不会回到她的故乡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 853,
+        "media_key": "3_2125436043788726273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8Q0h7WsAEbqFn.jpg",
+        "width": 1844
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125436488879878462",
+        "created_at": "2026-11-25T14:48:06.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125602434840178852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1966191605615841280",
+              "start": 0,
+              "username": "LiuZe77892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125602434840178852",
+        "in_reply_to_user_id": "1966191605615841280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125436488879878462",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiuZe77892 12号罪人永远都不会回到她的故乡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125436043788726273"
+          ]
+        },
+        "author_id": "1966191605615841280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125436488879878462",
+        "created_at": "2026-11-25T03:48:42.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:48:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125436488879878462"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NdDbmi6zPW",
+              "end": 64,
+              "expanded_url": "https://x.com/LiuZe77892/status/2125436488879878462/photo/1",
+              "media_key": "3_2125436043788726273",
+              "start": 41,
+              "url": "https://t.co/NdDbmi6zPW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125436488879878462",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125436043788726273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 435,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "晚上好，朋友们。\n\n现在心里有点难受，我要睡觉\n\n已经一年没回国....我想家了 https://t.co/NdDbmi6zPW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125602434840178852",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1170,
+          "like_count": 9876,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2711
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T17:26:44.000Z",
+        "description": "一个英国苦逼生物本科生，现任食指传令员",
+        "id": "1966191605615841280",
+        "is_identity_verified": false,
+        "location": "Aberdeen, Scotland",
+        "most_recent_tweet_id": "2125602329449673058",
+        "name": "我们的未来在哪",
+        "pinned_tweet_id": "2124587962813816882",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114745710662811648/bp64JS81_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2129,
+          "following_count": 2151,
+          "like_count": 6449,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 4747
+        },
+        "url": "",
+        "username": "LiuZe77892",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

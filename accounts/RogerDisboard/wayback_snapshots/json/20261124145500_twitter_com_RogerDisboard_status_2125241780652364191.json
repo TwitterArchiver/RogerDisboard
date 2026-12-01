@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1359647921210159105",
+          "name": "Rhythm games"
+        }
+      }
+    ],
+    "conversation_id": "2125241780652364191",
+    "created_at": "2026-11-24T14:55:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:55:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125241780652364191"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2100792548193390592",
+          "start": 3,
+          "username": "TamuNyaruQwQ"
+        },
+        {
+          "end": 115,
+          "id": "1971027114582474752",
+          "start": 101,
+          "username": "Kanataqqq0221"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125241780652364191",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125166386041557399",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TamuNyaruQwQ: 重新认识一下\n我是Kanataqかなたく/TamukiNyaru\n喜欢画画，主要产出音ゲー同人相关\n上一世我被牢马的司凤机器人单杀，这一世我要夺回属于我的一切（前世：@Kanataqqq0221 ）\n劳烦大家多多转发扩散😭 https://t…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Kanataqqq0221].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Kanataqqq0221",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Kanataqqq0221"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125166304181284864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfnla8AAHQGt.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166304168742914",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfnibkAI1MZ6.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166304634220544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfpRaMAAmf7t.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166304185417728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfnmaAAAZ9Z1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166304185516032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfnmbgAA1DDl.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166304592289792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfpHaYAATFCJ.jpg",
+        "width": 1431
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125166305338920960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bfr5bEAA53Ak.jpg",
+        "width": 1412
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          }
+        ],
+        "conversation_id": "2125241780652364191",
+        "created_at": "2026-11-24T14:55:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125241780652364191"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2100792548193390592",
+              "start": 3,
+              "username": "TamuNyaruQwQ"
+            },
+            {
+              "end": 115,
+              "id": "1971027114582474752",
+              "start": 101,
+              "username": "Kanataqqq0221"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125241780652364191",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125166386041557399",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TamuNyaruQwQ: 重新认识一下\n我是Kanataqかなたく/TamukiNyaru\n喜欢画画，主要产出音ゲー同人相关\n上一世我被牢马的司凤机器人单杀，这一世我要夺回属于我的一切（前世：@Kanataqqq0221 ）\n劳烦大家多多转发扩散😭 https://t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125166304181284864",
+            "3_2125166304168742914",
+            "3_2125166304634220544",
+            "3_2125166304185417728",
+            "3_2125166304185516032",
+            "3_2125166304592289792",
+            "3_2125166305338920960"
+          ]
+        },
+        "author_id": "2100792548193390592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          }
+        ],
+        "conversation_id": "2125166386041557399",
+        "created_at": "2026-11-24T09:55:24.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:55:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125166386041557399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 97,
+              "id": "1971027114582474752",
+              "start": 83,
+              "username": "Kanataqqq0221"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/1",
+              "media_key": "3_2125166304181284864",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/2",
+              "media_key": "3_2125166304168742914",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/3",
+              "media_key": "3_2125166304634220544",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/4",
+              "media_key": "3_2125166304185417728",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/5",
+              "media_key": "3_2125166304185516032",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/6",
+              "media_key": "3_2125166304592289792",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            },
+            {
+              "display_url": "pic.x.com/YgC4Ah2a6S",
+              "end": 135,
+              "expanded_url": "https://x.com/TamuNyaruQwQ/status/2125166386041557399/photo/7",
+              "media_key": "3_2125166305338920960",
+              "start": 112,
+              "url": "https://t.co/YgC4Ah2a6S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125166386041557399",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125166304181284864"
+          },
+          {
+            "media_key": "3_2125166304168742914"
+          },
+          {
+            "media_key": "3_2125166304634220544"
+          },
+          {
+            "media_key": "3_2125166304185417728"
+          },
+          {
+            "media_key": "3_2125166304185516032"
+          },
+          {
+            "media_key": "3_2125166304592289792"
+          },
+          {
+            "media_key": "3_2125166305338920960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 1745,
+          "like_count": 83,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "重新认识一下\n我是Kanataqかなたく/TamukiNyaru\n喜欢画画，主要产出音ゲー同人相关\n上一世我被牢马的司凤机器人单杀，这一世我要夺回属于我的一切（前世：@Kanataqqq0221 ）\n劳烦大家多多转发扩散😭 https://t.co/YgC4Ah2a6S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125241780652364191",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1164,
+          "like_count": 9781,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2687
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T03:45:05.000Z",
+        "description": "「Kanataqかなたく」\n臨時アカウントです\n彼@sanwenyuynewnas\n前世@Kanataqqq0221 帳號解封就鎖推",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 25,
+                "username": "sanwenyuynewnas"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "Kanataqqq0221"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/J410mmJixV"
+              }
+            ]
+          }
+        },
+        "id": "2100792548193390592",
+        "is_identity_verified": false,
+        "location": "1m内",
+        "most_recent_tweet_id": "2125212784522633319",
+        "name": "TamukiNyaruタムニャル＊聖",
+        "pinned_tweet_id": "2125166386041557399",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100792548193390592/1789703626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100795160250793984/k0yFDcMX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 42,
+          "like_count": 82,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 84
+        },
+        "url": "https://t.co/J410mmJixV",
+        "username": "TamuNyaruQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

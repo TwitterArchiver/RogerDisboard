@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125463420669681962",
+    "created_at": "2026-11-25T14:50:37.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:50:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125603064975626577"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2078068188257165312",
+          "start": 0,
+          "username": "Kyanite253"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125603064975626577",
+    "in_reply_to_user_id": "2078068188257165312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125463420669681962",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kyanite253 回响形态了\n回响形态了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125463016364023808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pWimboAAVkid.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463036727312384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pXudawAAzRVs.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463062727802880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pZPUawAABvCe.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463083871260672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8paeFaUAAH9pR.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463106017193984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pbwlacAAN1pN.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463127240355840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pc_paMAAIIgp.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463161734410240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pfAJbsAAwBCy.png",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125463171121184768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8pfjHagAAUeFX.png",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125463420669681962",
+        "created_at": "2026-11-25T14:50:37.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:50:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125603064975626577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2078068188257165312",
+              "start": 0,
+              "username": "Kyanite253"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125603064975626577",
+        "in_reply_to_user_id": "2078068188257165312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125463420669681962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kyanite253 回响形态了\n回响形态了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125463016364023808",
+            "3_2125463036727312384",
+            "3_2125463062727802880",
+            "3_2125463083871260672",
+            "3_2125463106017193984",
+            "3_2125463127240355840",
+            "3_2125463161734410240",
+            "3_2125463171121184768"
+          ]
+        },
+        "author_id": "2078068188257165312",
+        "conversation_id": "2125463420669681962",
+        "created_at": "2026-11-25T05:35:43.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125463420669681962"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/1",
+              "media_key": "3_2125463016364023808",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/2",
+              "media_key": "3_2125463036727312384",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/3",
+              "media_key": "3_2125463062727802880",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/4",
+              "media_key": "3_2125463083871260672",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/5",
+              "media_key": "3_2125463106017193984",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/6",
+              "media_key": "3_2125463127240355840",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/7",
+              "media_key": "3_2125463161734410240",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            },
+            {
+              "display_url": "pic.x.com/4ELL3Y5WHs",
+              "end": 51,
+              "expanded_url": "https://x.com/Kyanite253/status/2125463420669681962/photo/8",
+              "media_key": "3_2125463171121184768",
+              "start": 28,
+              "url": "https://t.co/4ELL3Y5WHs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125463420669681962",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125463016364023808"
+          },
+          {
+            "media_key": "3_2125463036727312384"
+          },
+          {
+            "media_key": "3_2125463062727802880"
+          },
+          {
+            "media_key": "3_2125463083871260672"
+          },
+          {
+            "media_key": "3_2125463106017193984"
+          },
+          {
+            "media_key": "3_2125463127240355840"
+          },
+          {
+            "media_key": "3_2125463161734410240"
+          },
+          {
+            "media_key": "3_2125463171121184768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 10199,
+          "like_count": 533,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 70
+        },
+        "reply_settings": "everyone",
+        "text": "图片损坏系列——全角色！（如果有更多新角色将继续更新） https://t.co/4ELL3Y5WHs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125603064975626577",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 1171,
+          "like_count": 9880,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2712
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-17T10:45:21.000Z",
+        "description": "=巧克累多/chocolado 正在学习使用这个软件请多包涵！不要AI！",
+        "id": "2078068188257165312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125539098249318616",
+        "name": "Kyanite",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078068188257165312/1784355651",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078364227463716864/HysP_S6n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 19,
+          "like_count": 134,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "Kyanite253",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

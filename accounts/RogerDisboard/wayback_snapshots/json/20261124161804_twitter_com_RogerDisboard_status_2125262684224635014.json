@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125262684224635014",
+    "created_at": "2026-11-24T16:18:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:18:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125262684224635014"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2096259043358896128",
+          "start": 3,
+          "username": "Whispertgx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125262684224635014",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 92
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124797128786784578",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Whispertgx: 孔子问学生:\"你们觉得，大学是什么?\"\n\n子路率先开口:\"大学当然是卷绩点，最好是拿国奖。先进学生会锻炼几年，争取大四之前保上研，为中华之崛起而读书。\"\n\n孔子笑了笑。\n\n冉有说:\"我也想保研，不过保研竞争太激烈了，考研也可以。实在不行就考个教资…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125262684224635014",
+        "created_at": "2026-11-24T16:18:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125262684224635014"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2096259043358896128",
+              "start": 3,
+              "username": "Whispertgx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125262684224635014",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124797128786784578",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Whispertgx: 孔子问学生:\"你们觉得，大学是什么?\"\n\n子路率先开口:\"大学当然是卷绩点，最好是拿国奖。先进学生会锻炼几年，争取大四之前保上研，为中华之崛起而读书。\"\n\n孔子笑了笑。\n\n冉有说:\"我也想保研，不过保研竞争太激烈了，考研也可以。实在不行就考个教资…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096259043358896128",
+        "conversation_id": "2124797128786784578",
+        "created_at": "2026-11-23T09:28:06.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124797128786784578"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124797128786784578",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "孔子问学生:\"你们觉得，大学是什么?\"\n\n子路率先开口:\"大学当然是卷绩点，最好是拿国奖。先进学生会锻炼几年，争取大四之前保上研，为中华之崛起而读书。\"\n\n孔子笑了笑。\n\n冉有说:\"我也想保研，不过保研竞争太激烈了，考研也可以。实在不行就考个教资，五险一金，稳定就行。\"孔子又笑了笑。\n\n公西华谦虚道:\"我不敢说自己有什么远大理想。我只想过六级，再考个雅思，争取大三进实验室，搞搞科研。\"孔子沉默了一会儿。曾皙正在旁边刷手机。孔子问:\"点，你呢?\"\n\n曾皙放下手机说:\"他们想的都挺好，只是我不想卷绩点，也不想保研。\"\n\n孔子说:\"这有什么?大家不过是各自聊聊自己的志向。\"\n\n曾皙说:\n\n\"我想找一片没课的空地躺着晒太阳。等到太阳落山，进食堂买碗热汤面，到操场散步，边吹风边一口一口地喝完，再外放着我最爱的歌单骑车回宿舍。最好是周二，下午没课，天气不冷不热，第二天不用早起，也没有必须交的作业。如果非要还有什么愿望，那就是骑车回宿舍路上别遇到查寝的辅导员。\"\n\n孔子长叹一声。\"吾与点也。\""
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 32921,
+          "like_count": 879,
+          "quote_count": 17,
+          "reply_count": 36,
+          "retweet_count": 92
+        },
+        "reply_settings": "everyone",
+        "text": "孔子问学生:\"你们觉得，大学是什么?\"\n\n子路率先开口:\"大学当然是卷绩点，最好是拿国奖。先进学生会锻炼几年，争取大四之前保上研，为中华之崛起而读书。\"\n\n孔子笑了笑。\n\n冉有说:\"我也想保研，不过保研竞争太激烈了，考研也可以。实在不行就考个教资，五险一金，稳定就行。\"孔子又笑了笑。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125262684224635014",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1169,
+          "like_count": 9852,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2695
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-05T15:29:08.000Z",
+        "description": "06在读工科大学生\nAl、crypto、社会观察\n\n全类ai充值：https://t.co/wBsWnVRoJN\ntg：@Whispertgx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 60,
+                "username": "Whispertgx"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "whisper-ai.store",
+                "end": 56,
+                "expanded_url": "http://whisper-ai.store/",
+                "start": 33,
+                "url": "https://t.co/wBsWnVRoJN"
+              }
+            ]
+          }
+        },
+        "id": "2096259043358896128",
+        "is_identity_verified": false,
+        "location": "Japan kyoto",
+        "most_recent_tweet_id": "2125222654198382816",
+        "name": "Whisper",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096259043358896128/1791612702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108804393860841473/NFthSfXs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5739,
+          "following_count": 3851,
+          "like_count": 1439,
+          "listed_count": 4,
+          "media_count": 72,
+          "tweet_count": 1074
+        },
+        "url": "",
+        "username": "Whispertgx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

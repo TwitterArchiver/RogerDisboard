@@ -1,0 +1,495 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121583883108134912",
+        "3_2121583883049369600",
+        "3_2121583883045273600",
+        "3_2121583883049398275",
+        "3_2121583883053563905",
+        "3_2121583883070386176",
+        "3_2121583883062018048",
+        "3_2121583883305230336",
+        "3_2121583883070427136",
+        "3_2121583883070439424"
+      ]
+    },
+    "author_id": "1946593949180993536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2121584091539849377",
+    "created_at": "2026-11-14T12:40:39.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:40:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121584091539849377"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/1",
+          "media_key": "3_2121583883108134912",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/2",
+          "media_key": "3_2121583883049369600",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/3",
+          "media_key": "3_2121583883045273600",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/4",
+          "media_key": "3_2121583883049398275",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/5",
+          "media_key": "3_2121583883053563905",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/6",
+          "media_key": "3_2121583883070386176",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/7",
+          "media_key": "3_2121583883062018048",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/8",
+          "media_key": "3_2121583883305230336",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/9",
+          "media_key": "3_2121583883070427136",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        },
+        {
+          "display_url": "pic.x.com/gQyT8fQpCf",
+          "end": 49,
+          "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/10",
+          "media_key": "3_2121583883070439424",
+          "start": 26,
+          "url": "https://t.co/gQyT8fQpCf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121584091539849377",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121583883108134912"
+      },
+      {
+        "media_key": "3_2121583883049369600"
+      },
+      {
+        "media_key": "3_2121583883045273600"
+      },
+      {
+        "media_key": "3_2121583883049398275"
+      },
+      {
+        "media_key": "3_2121583883053563905"
+      },
+      {
+        "media_key": "3_2121583883070386176"
+      },
+      {
+        "media_key": "3_2121583883062018048"
+      },
+      {
+        "media_key": "3_2121583883305230336"
+      },
+      {
+        "media_key": "3_2121583883070427136"
+      },
+      {
+        "media_key": "3_2121583883070439424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今天再次和家人去了上次的日料店\n这次没有忘带相机了 https://t.co/gQyT8fQpCf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2121583883108134912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTRHasAAfjZ_.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2121583883049369600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ5aAAAEe7o.jpg",
+        "width": 4096
+      },
+      {
+        "height": 943,
+        "media_key": "3_2121583883045273600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ4bgAAbhV5.jpg",
+        "width": 1677
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2121583883049398275",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ5acAMeJMF.jpg",
+        "width": 2097
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2121583883053563905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ6aAAEaSAx.jpg",
+        "width": 2097
+      },
+      {
+        "height": 754,
+        "media_key": "3_2121583883070386176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ-asAAnfOi.jpg",
+        "width": 1342
+      },
+      {
+        "height": 943,
+        "media_key": "3_2121583883062018048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ8bAAAzbYn.jpg",
+        "width": 1677
+      },
+      {
+        "height": 943,
+        "media_key": "3_2121583883305230336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTR2aIAAMmOZ.jpg",
+        "width": 1677
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2121583883070427136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ-bUAA2Fww.jpg",
+        "width": 2097
+      },
+      {
+        "height": 943,
+        "media_key": "3_2121583883070439424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFhTQ-bgAAk6t1.jpg",
+        "width": 1677
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121583883108134912",
+            "3_2121583883049369600",
+            "3_2121583883045273600",
+            "3_2121583883049398275",
+            "3_2121583883053563905",
+            "3_2121583883070386176",
+            "3_2121583883062018048",
+            "3_2121583883305230336",
+            "3_2121583883070427136",
+            "3_2121583883070439424"
+          ]
+        },
+        "author_id": "1946593949180993536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2121584091539849377",
+        "created_at": "2026-11-14T12:40:39.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:40:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121584091539849377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/1",
+              "media_key": "3_2121583883108134912",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/2",
+              "media_key": "3_2121583883049369600",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/3",
+              "media_key": "3_2121583883045273600",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/4",
+              "media_key": "3_2121583883049398275",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/5",
+              "media_key": "3_2121583883053563905",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/6",
+              "media_key": "3_2121583883070386176",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/7",
+              "media_key": "3_2121583883062018048",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/8",
+              "media_key": "3_2121583883305230336",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/9",
+              "media_key": "3_2121583883070427136",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            },
+            {
+              "display_url": "pic.x.com/gQyT8fQpCf",
+              "end": 49,
+              "expanded_url": "https://x.com/RogerDisboard/status/2121584091539849377/photo/10",
+              "media_key": "3_2121583883070439424",
+              "start": 26,
+              "url": "https://t.co/gQyT8fQpCf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121584091539849377",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121583883108134912"
+          },
+          {
+            "media_key": "3_2121583883049369600"
+          },
+          {
+            "media_key": "3_2121583883045273600"
+          },
+          {
+            "media_key": "3_2121583883049398275"
+          },
+          {
+            "media_key": "3_2121583883053563905"
+          },
+          {
+            "media_key": "3_2121583883070386176"
+          },
+          {
+            "media_key": "3_2121583883062018048"
+          },
+          {
+            "media_key": "3_2121583883305230336"
+          },
+          {
+            "media_key": "3_2121583883070427136"
+          },
+          {
+            "media_key": "3_2121583883070439424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天再次和家人去了上次的日料店\n这次没有忘带相机了 https://t.co/gQyT8fQpCf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2121584091539849377",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 652,
+          "following_count": 1122,
+          "like_count": 9476,
+          "listed_count": 0,
+          "media_count": 292,
+          "tweet_count": 2590
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

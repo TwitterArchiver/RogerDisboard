@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2124415463333740690",
+    "created_at": "2026-11-22T15:55:04.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:55:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124532124191789214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1884257206696124416",
+          "start": 0,
+          "username": "mikuumi_39"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124532124191789214",
+    "in_reply_to_user_id": "1884257206696124416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124415463333740690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mikuumi_39 那确实很该死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2124415463333740690",
+        "created_at": "2026-11-22T15:55:04.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:55:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124532124191789214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1884257206696124416",
+              "start": 0,
+              "username": "mikuumi_39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124532124191789214",
+        "in_reply_to_user_id": "1884257206696124416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124415463333740690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mikuumi_39 那确实很该死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884257206696124416",
+        "conversation_id": "2124415463333740690",
+        "created_at": "2026-11-22T08:11:30.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124415463333740690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124415463333740690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 336,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "据知情人士透露黄仁勋上厕所不仅不冲还把纸给顺手"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2124532124191789214",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 664,
+          "following_count": 1151,
+          "like_count": 9694,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2665
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-28T15:08:48.000Z",
+        "description": "高中生｜vibe coding｜Linux | intp|126岁\n搞機｜硬體 DIY｜數位科技\n二次元｜劇情独立玩法向遊戲\n極度內向|玩轻度HiFi（不魔怔）\n术力口|Vocaloid|  互fo喵（有忘记可以提醒 喵~\n小号@mikuumi_027\n\ntg：https://t.co/b6XDqc0bej",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 114,
+                "username": "mikuumi_027"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/mikuumi_39",
+                "end": 154,
+                "expanded_url": "http://t.me/mikuumi_39",
+                "start": 131,
+                "url": "https://t.co/b6XDqc0bej"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mikuumi39.github.io/mikuumi/",
+                "end": 23,
+                "expanded_url": "https://mikuumi39.github.io/mikuumi/",
+                "start": 0,
+                "url": "https://t.co/DrbAA9E7fm"
+              }
+            ]
+          }
+        },
+        "id": "1884257206696124416",
+        "is_identity_verified": false,
+        "location": "广东海口",
+        "most_recent_tweet_id": "2124525642683412516",
+        "name": "mikuumi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2104547088147333201",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884257206696124416/1792845432",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076959122340433921/gTs5H3xh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 363,
+          "like_count": 6731,
+          "listed_count": 0,
+          "media_count": 347,
+          "tweet_count": 2044
+        },
+        "url": "https://t.co/DrbAA9E7fm",
+        "username": "mikuumi_39",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125238992157474852",
+    "created_at": "2026-11-24T14:43:55.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:43:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125238992157474852"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/schale_1292834…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/schale_12928345/status/2125148215561617827",
+          "start": 35,
+          "url": "https://t.co/YgfCmZ7kkS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125238992157474852",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125148215561617827",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "以防有列表不知道我是男是女，我在这里声明一下 \n我是神様ROGER😋 https://t.co/YgfCmZ7kkS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125238992157474852",
+        "created_at": "2026-11-24T14:43:55.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:43:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125238992157474852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/schale_1292834…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/schale_12928345/status/2125148215561617827",
+              "start": 35,
+              "url": "https://t.co/YgfCmZ7kkS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125238992157474852",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125148215561617827",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以防有列表不知道我是男是女，我在这里声明一下 \n我是神様ROGER😋 https://t.co/YgfCmZ7kkS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1817529169276026880",
+        "conversation_id": "2125148215561617827",
+        "created_at": "2026-11-24T08:43:12.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125148215561617827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Lingxing_miose…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/Lingxing_miosei/status/2125104282785710427",
+              "start": 29,
+              "url": "https://t.co/yOovEnAIIu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125148215561617827",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 942,
+          "like_count": 16,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125104282785710427",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "以防有列表不知道我是男是女，我在这里声明一下\n我是杏仁😋 https://t.co/yOovEnAIIu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125238992157474852",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 1163,
+          "like_count": 9768,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2682
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-28T11:55:05.000Z",
+        "description": "平成19年小登1️⃣9️⃣｜大學生在讀中📚｜股票散戶📈｜見習運転手🚘｜進步保守主義者🛑｜主和派🕊\n喜歡的ゲーム🎮：WoWs｜GTA5｜NTE｜WMMT｜頭文字DAC\n其他愛好：JDM🏎｜鐵道🚆｜アニメ📺\n🈚OD🈚酒精🈚煙等不良嗜好\n歡迎DM📨互fo👫和日中友好人士🇯🇵🇨🇳！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/schale_12928345",
+                "end": 23,
+                "expanded_url": "https://ngl.link/schale_12928345",
+                "start": 0,
+                "url": "https://t.co/trYZSMteJo"
+              }
+            ]
+          }
+        },
+        "id": "1817529169276026880",
+        "is_identity_verified": false,
+        "location": "中華人民共和国 東北地方",
+        "most_recent_tweet_id": "2125204114388987916",
+        "name": "杏仁ぐるぐる🇯🇵🇨🇳",
+        "pinned_tweet_id": "2122261169880899713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817529169276026880/1781846655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117658141861261312/KKfrDwky_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 348,
+          "like_count": 36756,
+          "listed_count": 0,
+          "media_count": 236,
+          "tweet_count": 2828
+        },
+        "url": "https://t.co/trYZSMteJo",
+        "username": "schale_12928345",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

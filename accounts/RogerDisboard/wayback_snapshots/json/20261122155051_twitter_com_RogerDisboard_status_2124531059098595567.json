@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2124528744274510331",
+    "created_at": "2026-11-22T15:50:51.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:50:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124531059098595567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "142761596",
+          "start": 0,
+          "username": "FZY250926"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124531059098595567",
+    "in_reply_to_user_id": "142761596",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124528744274510331",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FZY250926 好强的刷推力"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2124528744274510331].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2124528744274510331",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2124528744274510331"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2124528744274510331",
+        "created_at": "2026-11-22T15:50:51.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:50:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124531059098595567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "142761596",
+              "start": 0,
+              "username": "FZY250926"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124531059098595567",
+        "in_reply_to_user_id": "142761596",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124528744274510331",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FZY250926 好强的刷推力"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2124531059098595567",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 664,
+          "following_count": 1151,
+          "like_count": 9691,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2664
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-11T17:58:18.000Z",
+        "description": "这是简介ฅ⁠^⁠•⁠ﻌ⁠•⁠^⁠ฅ\n这是蓝天ฅ⁠^⁠•⁠ﻌ⁠•⁠^⁠ฅ：https://t.co/NZKInERglW\nhttps://t.co/PDmu4Rzr0k",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/drift-…",
+                "end": 59,
+                "expanded_url": "https://bsky.app/profile/drift-xg.bsky.social",
+                "start": 36,
+                "url": "https://t.co/NZKInERglW"
+              },
+              {
+                "display_url": "bsky.app/profile/luc091…",
+                "end": 83,
+                "expanded_url": "https://bsky.app/profile/luc091305.bsky.social",
+                "start": 60,
+                "url": "https://t.co/PDmu4Rzr0k"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "这是网页.com",
+                "end": 23,
+                "expanded_url": "http://xn--0iv827cyvl78h.com",
+                "start": 0,
+                "url": "https://t.co/Exc2GEMxZw"
+              }
+            ]
+          }
+        },
+        "id": "142761596",
+        "is_identity_verified": false,
+        "location": "这是位置ฅ⁠^⁠•⁠ﻌ⁠•⁠^⁠ฅ",
+        "most_recent_tweet_id": "2122596472902353370",
+        "name": "溯᳐光᳐੭•G3",
+        "pinned_tweet_id": "2048232713686298920",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/142761596/1788323120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100934016266358784/z6Ulb7rU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 398,
+          "like_count": 160540,
+          "listed_count": 1,
+          "media_count": 1310,
+          "tweet_count": 2132
+        },
+        "url": "https://t.co/Exc2GEMxZw",
+        "username": "FZY250926",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

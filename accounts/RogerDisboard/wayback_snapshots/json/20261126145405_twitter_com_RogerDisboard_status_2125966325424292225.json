@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1946593949180993536",
+    "conversation_id": "2125966325424292225",
+    "created_at": "2026-11-26T14:54:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T15:54:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125966325424292225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1390652924481527810",
+          "start": 3,
+          "username": "zqtlovekris99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125966325424292225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125814181228376288",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zqtlovekris99: 这俩人本质上就是同一类人，都是自身经济条件不错，并且深知如何吸引眼球的来卖惨的上层人，说出来多讽刺啊，一个是大厂高技术员工，一个是家长溺爱国外读书，上网卖卖惨，安慰他们的都是那些自己找不上工作买药都买不起还要被家长送扭转的mtf们，你们这帮…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 826,
+        "media_key": "3_2125809426686947328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBkaRnaMAAOsxA.jpg",
+        "width": 1105
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946593949180993536",
+        "conversation_id": "2125966325424292225",
+        "created_at": "2026-11-26T14:54:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125966325424292225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1390652924481527810",
+              "start": 3,
+              "username": "zqtlovekris99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125966325424292225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125814181228376288",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zqtlovekris99: 这俩人本质上就是同一类人，都是自身经济条件不错，并且深知如何吸引眼球的来卖惨的上层人，说出来多讽刺啊，一个是大厂高技术员工，一个是家长溺爱国外读书，上网卖卖惨，安慰他们的都是那些自己找不上工作买药都买不起还要被家长送扭转的mtf们，你们这帮…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125809426686947328"
+          ]
+        },
+        "author_id": "1390652924481527810",
+        "conversation_id": "2125814181228376288",
+        "created_at": "2026-11-26T04:49:31.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:49:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125814181228376288"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XVyvYQ8I4S",
+              "end": 167,
+              "expanded_url": "https://x.com/zqtlovekris99/status/2125814181228376288/photo/1",
+              "media_key": "3_2125809426686947328",
+              "start": 144,
+              "url": "https://t.co/XVyvYQ8I4S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125814181228376288",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125809426686947328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这俩人本质上就是同一类人，都是自身经济条件不错，并且深知如何吸引眼球的来卖惨的上层人，说出来多讽刺啊，一个是大厂高技术员工，一个是家长溺爱国外读书，上网卖卖惨，安慰他们的都是那些自己找不上工作买药都买不起还要被家长送扭转的mtf们，你们这帮优绩主义mtf能不能先顾好自己，你可怜他了有人可怜你吗？\n\n就嗯炒，tyw是动不动就吃药药然后超绝不经意告诉所有人等着被救，小岛是超绝不经意发个退网通知吸引了几百条评论，一天后去翻他这条翻了五分钟才翻出来，这叫退网？大概也就是小岛年龄比较大知道嗑药伤脑子就不拿这个炒了罢。\n\n仅叙述事实而已，tyw干得坏事害的人有各种人证物证，小岛有没有参与过害人我不知道，我没见过，可能他确实没干过，可能他只是年纪大更会藏了，谁知道呢。但他跟tyw联动是事实，这就够我声讨他两页了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 25630,
+          "like_count": 388,
+          "quote_count": 9,
+          "reply_count": 38,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "这俩人本质上就是同一类人，都是自身经济条件不错，并且深知如何吸引眼球的来卖惨的上层人，说出来多讽刺啊，一个是大厂高技术员工，一个是家长溺爱国外读书，上网卖卖惨，安慰他们的都是那些自己找不上工作买药都买不起还要被家长送扭转的mtf们，你们这帮优绩主义mtf能不能先顾好自己，你可怜他了有人 https://t.co/XVyvYQ8I4S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-07-19T15:32:31.000Z",
+        "description": "人生就是要幼稚一点才有乐趣/2008/（希望）永远是12岁/不o不割不健全/友跨/继承@Aureliax17QwQ的心意，我将继续成为心理委员/随机掉落奇妙思想/查成分互fo喵/欢迎私信喵/月计/永远和@mendong_tian剧烈贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 43,
+                "username": "Aureliax17QwQ"
+              },
+              {
+                "end": 114,
+                "start": 101,
+                "username": "mendong_tian"
+              }
+            ]
+          }
+        },
+        "id": "1946593949180993536",
+        "is_identity_verified": false,
+        "location": "Disboard",
+        "most_recent_tweet_id": "2125966325424292225",
+        "name": "DISBOARDの神様Roger",
+        "pinned_tweet_id": "2066903285324452123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946593949180993536/1754411403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952769024816783360/Ec1PgkNp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 674,
+          "following_count": 1178,
+          "like_count": 9949,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 2745
+        },
+        "url": "",
+        "username": "RogerDisboard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T13:02:12.000Z",
+        "description": "翻车顺女喵，备用 @Grtr_nk\n🍀关注竹蜻蜓喵谢谢喵🍀回fo请私信谢谢喵 | 闺蜜 @richelieu_ego 🐱 @Citrus_amara",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 9,
+                "username": "Grtr_nk"
+              },
+              {
+                "end": 58,
+                "start": 44,
+                "username": "richelieu_ego"
+              },
+              {
+                "end": 74,
+                "start": 61,
+                "username": "Citrus_amara"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekotonbo1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/nekotonbo1",
+                "start": 0,
+                "url": "https://t.co/WeibacoXza"
+              }
+            ]
+          }
+        },
+        "id": "1390652924481527810",
+        "is_identity_verified": false,
+        "location": "求求你们多发点提问箱吧😭",
+        "most_recent_tweet_id": "2125966000550301746",
+        "name": "🍀🍥竹蜻蜓🍥🍀",
+        "pinned_tweet_id": "2100121987654045882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390652924481527810/1759414168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005202233164709888/10McwBTc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14815,
+          "following_count": 1849,
+          "like_count": 26778,
+          "listed_count": 16,
+          "media_count": 6534,
+          "tweet_count": 30792
+        },
+        "url": "https://t.co/WeibacoXza",
+        "username": "zqtlovekris99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
